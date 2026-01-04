@@ -1,0 +1,2 @@
+C:\Users\abdelrehem.mohamed\source\repos\BIMtools.RoomTag3D\BIMtools.RoomTag3D\obj\Debug\BIMtools.RoomTag3D.csproj.AssemblyReference.cache
+C:\Users\abdelrehem.mohamed\source\repos\BIMtools.RoomTag3D\BIMtools.RoomTag3D\obj\Debug\BIMtools.RoomTag3D.csproj.CoreCompileInputs.cache
